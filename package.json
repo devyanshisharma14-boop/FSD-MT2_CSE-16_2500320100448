@@ -1,0 +1,26 @@
+{
+  "name": "fsd-mt2-practical",
+  "version": "1.0.0",
+  "description": "",
+  "main": "const mongoose = require('mongoose');.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devyanshisharma14-boop/FSD-MT2_CSE-16_2500320100448.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/devyanshisharma14-boop/FSD-MT2_CSE-16_2500320100448/issues"
+  },
+  "homepage": "https://github.com/devyanshisharma14-boop/FSD-MT2_CSE-16_2500320100448#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongoose": "^9.13.5"
+  }
+}
